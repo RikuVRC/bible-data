@@ -1853,9 +1853,9 @@
     }
   ],
   "commentaries": {
-    "count": 335950,
-    "verseCount": 31102,
-    "authorCount": 214,
+    "count": 320084,
+    "verseCount": 31099,
+    "authorCount": 213,
     "authors": [
       {
         "id": "abba-besa",
@@ -1904,10 +1904,6 @@
       {
         "id": "ambrosiaster",
         "name": "Ambrosiaster"
-      },
-      {
-        "id": "amphilochius-of-iconium",
-        "name": "Amphilochius of Iconium"
       },
       {
         "id": "andreas-of-caesarea",
