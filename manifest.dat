@@ -1852,6 +1852,869 @@
       ]
     }
   ],
+  "commentaries": {
+    "count": 335950,
+    "verseCount": 31102,
+    "authorCount": 214,
+    "authors": [
+      {
+        "id": "abba-besa",
+        "name": "Abba Besa"
+      },
+      {
+        "id": "abba-poemen",
+        "name": "Abba Poemen"
+      },
+      {
+        "id": "acacius-of-beroea",
+        "name": "Acacius of Beroea"
+      },
+      {
+        "id": "acacius-of-caesarea",
+        "name": "Acacius of Caesarea"
+      },
+      {
+        "id": "adam-clarke",
+        "name": "Adam Clarke"
+      },
+      {
+        "id": "adamnan-of-iona",
+        "name": "Adamnán of Iona"
+      },
+      {
+        "id": "albert-barnes",
+        "name": "Albert Barnes"
+      },
+      {
+        "id": "alcuin-of-york",
+        "name": "Alcuin of York"
+      },
+      {
+        "id": "alexander-of-alexandria",
+        "name": "Alexander of Alexandria"
+      },
+      {
+        "id": "alexander-of-jerusalem",
+        "name": "Alexander of Jerusalem"
+      },
+      {
+        "id": "ambrose-of-milan",
+        "name": "Ambrose of Milan"
+      },
+      {
+        "id": "ambrosiaster",
+        "name": "Ambrosiaster"
+      },
+      {
+        "id": "amphilochius-of-iconium",
+        "name": "Amphilochius of Iconium"
+      },
+      {
+        "id": "andreas-of-caesarea",
+        "name": "Andreas of Caesarea"
+      },
+      {
+        "id": "anselm-of-laon",
+        "name": "Anselm of Laon"
+      },
+      {
+        "id": "anthony-the-great",
+        "name": "Anthony the Great"
+      },
+      {
+        "id": "aphrahat-the-persian-sage",
+        "name": "Aphrahat the Persian Sage"
+      },
+      {
+        "id": "aponius",
+        "name": "Aponius"
+      },
+      {
+        "id": "apringius-of-beja",
+        "name": "Apringius of Beja"
+      },
+      {
+        "id": "aquinas-study-bible",
+        "name": "Aquinas Study Bible"
+      },
+      {
+        "id": "arnobius-of-sicca",
+        "name": "Arnobius of Sicca"
+      },
+      {
+        "id": "arnobius-the-younger",
+        "name": "Arnobius the Younger"
+      },
+      {
+        "id": "athanasius-of-alexandria",
+        "name": "Athanasius of Alexandria"
+      },
+      {
+        "id": "athenagoras-of-athens",
+        "name": "Athenagoras of Athens"
+      },
+      {
+        "id": "augustine-of-hippo",
+        "name": "Augustine of Hippo"
+      },
+      {
+        "id": "basil-of-seleucia",
+        "name": "Basil of Seleucia"
+      },
+      {
+        "id": "basil-the-great",
+        "name": "Basil the Great"
+      },
+      {
+        "id": "bede",
+        "name": "Bede"
+      },
+      {
+        "id": "benedict-of-nursia",
+        "name": "Benedict of Nursia"
+      },
+      {
+        "id": "berengaudus",
+        "name": "Berengaudus"
+      },
+      {
+        "id": "bernard-of-clairvaux",
+        "name": "Bernard of Clairvaux"
+      },
+      {
+        "id": "book-of-steps",
+        "name": "Book of Steps"
+      },
+      {
+        "id": "braulio-of-zaragoza",
+        "name": "Braulio of Zaragoza"
+      },
+      {
+        "id": "c-i-scofield",
+        "name": "C. I. Scofield"
+      },
+      {
+        "id": "caesarius-of-arles",
+        "name": "Caesarius of Arles"
+      },
+      {
+        "id": "caius-presbyter-of-rome",
+        "name": "Caius Presbyter of Rome"
+      },
+      {
+        "id": "callistus-i-of-rome",
+        "name": "Callistus I of Rome"
+      },
+      {
+        "id": "cambridge-bible-commentary",
+        "name": "Cambridge Bible Commentary"
+      },
+      {
+        "id": "cassiodorus-senator",
+        "name": "Cassiodorus Senator"
+      },
+      {
+        "id": "charles-ellicott",
+        "name": "Charles Ellicott"
+      },
+      {
+        "id": "chromatius-of-aquileia",
+        "name": "Chromatius of Aquileia"
+      },
+      {
+        "id": "clement-of-alexandria",
+        "name": "Clement of Alexandria"
+      },
+      {
+        "id": "clement-of-rome",
+        "name": "Clement of Rome"
+      },
+      {
+        "id": "commodian",
+        "name": "Commodian"
+      },
+      {
+        "id": "cornelius-a-lapide",
+        "name": "Cornelius a Lapide"
+      },
+      {
+        "id": "cyprian-of-carthage",
+        "name": "Cyprian of Carthage"
+      },
+      {
+        "id": "cyril-of-alexandria",
+        "name": "Cyril of Alexandria"
+      },
+      {
+        "id": "cyril-of-jerusalem",
+        "name": "Cyril of Jerusalem"
+      },
+      {
+        "id": "diadochos-of-photiki",
+        "name": "Diadochos of Photiki"
+      },
+      {
+        "id": "didascalia-apostolorum",
+        "name": "Didascalia Apostolorum"
+      },
+      {
+        "id": "didymus-the-blind",
+        "name": "Didymus the Blind"
+      },
+      {
+        "id": "diodorus-of-tarsus",
+        "name": "Diodorus of Tarsus"
+      },
+      {
+        "id": "dionysius-of-alexandria",
+        "name": "Dionysius of Alexandria"
+      },
+      {
+        "id": "dionysius-of-corinth",
+        "name": "Dionysius of Corinth"
+      },
+      {
+        "id": "dorotheos-of-gaza",
+        "name": "Dorotheos of Gaza"
+      },
+      {
+        "id": "douay-rheims-1609",
+        "name": "Douay Rheims 1609"
+      },
+      {
+        "id": "english-annotations-1645",
+        "name": "English Annotations (1645)"
+      },
+      {
+        "id": "ephrem-the-syrian",
+        "name": "Ephrem the Syrian"
+      },
+      {
+        "id": "epiphanius-of-cyprus",
+        "name": "Epiphanius of Cyprus"
+      },
+      {
+        "id": "epiphanius-the-latin",
+        "name": "Epiphanius the Latin"
+      },
+      {
+        "id": "erasmus-of-rotterdam",
+        "name": "Erasmus of Rotterdam"
+      },
+      {
+        "id": "eugippius",
+        "name": "Eugippius"
+      },
+      {
+        "id": "eusebius-of-caesarea",
+        "name": "Eusebius of Caesarea"
+      },
+      {
+        "id": "eusebius-of-emesa",
+        "name": "Eusebius of Emesa"
+      },
+      {
+        "id": "eusebius-of-vercelli",
+        "name": "Eusebius of Vercelli"
+      },
+      {
+        "id": "eustathius-of-antioch",
+        "name": "Eustathius of Antioch"
+      },
+      {
+        "id": "evagrius-ponticus",
+        "name": "Evagrius Ponticus"
+      },
+      {
+        "id": "eznik-of-kolb",
+        "name": "Eznik of Kolb"
+      },
+      {
+        "id": "fabian-of-rome",
+        "name": "Fabian of Rome"
+      },
+      {
+        "id": "facundus-of-hermiane",
+        "name": "Facundus of Hermiane"
+      },
+      {
+        "id": "faustinus-of-lyon",
+        "name": "Faustinus of Lyon"
+      },
+      {
+        "id": "faustus-of-riez",
+        "name": "Faustus of Riez"
+      },
+      {
+        "id": "fructuosus-of-braga",
+        "name": "Fructuosus of Braga"
+      },
+      {
+        "id": "fulgentius-of-ruspe",
+        "name": "Fulgentius of Ruspe"
+      },
+      {
+        "id": "gaius-marius-victorinus",
+        "name": "Gaius Marius Victorinus"
+      },
+      {
+        "id": "gaudentius-of-rimini",
+        "name": "Gaudentius of Rimini"
+      },
+      {
+        "id": "geneva-bible-notes",
+        "name": "Geneva Bible Notes"
+      },
+      {
+        "id": "gennadius-of-constantinople",
+        "name": "Gennadius of Constantinople"
+      },
+      {
+        "id": "george-leo-haydock",
+        "name": "George Leo Haydock"
+      },
+      {
+        "id": "glossa-ordinaria",
+        "name": "Glossa Ordinaria"
+      },
+      {
+        "id": "greek-expositor",
+        "name": "Greek Expositor"
+      },
+      {
+        "id": "gregory-of-elvira",
+        "name": "Gregory of Elvira"
+      },
+      {
+        "id": "gregory-of-nazianzus",
+        "name": "Gregory of Nazianzus"
+      },
+      {
+        "id": "gregory-of-nyssa",
+        "name": "Gregory of Nyssa"
+      },
+      {
+        "id": "gregory-palamas",
+        "name": "Gregory Palamas"
+      },
+      {
+        "id": "gregory-thaumaturgus",
+        "name": "Gregory Thaumaturgus"
+      },
+      {
+        "id": "gregory-the-great",
+        "name": "Gregory the Great"
+      },
+      {
+        "id": "haimo-of-auxerre",
+        "name": "Haimo of Auxerre"
+      },
+      {
+        "id": "haymo-of-faversham",
+        "name": "Haymo of Faversham"
+      },
+      {
+        "id": "hegesippus",
+        "name": "Hegesippus"
+      },
+      {
+        "id": "hesychius-of-jerusalem",
+        "name": "Hesychius of Jerusalem"
+      },
+      {
+        "id": "hilary-of-arles",
+        "name": "Hilary of Arles"
+      },
+      {
+        "id": "hilary-of-poitiers",
+        "name": "Hilary of Poitiers"
+      },
+      {
+        "id": "hippolytus-of-rome",
+        "name": "Hippolytus of Rome"
+      },
+      {
+        "id": "horsiesios",
+        "name": "Horsiesios"
+      },
+      {
+        "id": "hugh-of-saint-cher",
+        "name": "Hugh of Saint-Cher"
+      },
+      {
+        "id": "ignatius-of-antioch",
+        "name": "Ignatius of Antioch"
+      },
+      {
+        "id": "interlinear-gloss",
+        "name": "Interlinear Gloss"
+      },
+      {
+        "id": "irenaeus-of-lyons",
+        "name": "Irenaeus of Lyons"
+      },
+      {
+        "id": "isaac-of-syria",
+        "name": "Isaac of Syria"
+      },
+      {
+        "id": "isidore-of-seville",
+        "name": "Isidore of Seville"
+      },
+      {
+        "id": "jacob-bar-salibi",
+        "name": "Jacob Bar-Salibi"
+      },
+      {
+        "id": "jacob-of-edessa",
+        "name": "Jacob of Edessa"
+      },
+      {
+        "id": "jacob-of-serugh",
+        "name": "Jacob of Serugh"
+      },
+      {
+        "id": "jamieson-fausset-and-brown",
+        "name": "Jamieson, Fausset and Brown"
+      },
+      {
+        "id": "jerome",
+        "name": "Jerome"
+      },
+      {
+        "id": "john-calvin",
+        "name": "John Calvin"
+      },
+      {
+        "id": "john-cassian",
+        "name": "John Cassian"
+      },
+      {
+        "id": "john-chrysostom",
+        "name": "John Chrysostom"
+      },
+      {
+        "id": "john-gill",
+        "name": "John Gill"
+      },
+      {
+        "id": "john-of-antioch",
+        "name": "John of Antioch"
+      },
+      {
+        "id": "john-of-damascus",
+        "name": "John of Damascus"
+      },
+      {
+        "id": "john-of-the-cross",
+        "name": "John of the Cross"
+      },
+      {
+        "id": "john-the-elder",
+        "name": "John the Elder"
+      },
+      {
+        "id": "john-trapp",
+        "name": "John Trapp"
+      },
+      {
+        "id": "john-wesley",
+        "name": "John Wesley"
+      },
+      {
+        "id": "julian-of-eclanum",
+        "name": "Julian of Eclanum"
+      },
+      {
+        "id": "julian-of-toledo",
+        "name": "Julian of Toledo"
+      },
+      {
+        "id": "julius-africanus",
+        "name": "Julius Africanus"
+      },
+      {
+        "id": "julius-firmicus-maternus",
+        "name": "Julius Firmicus Maternus"
+      },
+      {
+        "id": "justin-martyr",
+        "name": "Justin Martyr"
+      },
+      {
+        "id": "keil-and-delitzsch",
+        "name": "Keil and Delitzsch"
+      },
+      {
+        "id": "lactantius",
+        "name": "Lactantius"
+      },
+      {
+        "id": "leander-of-seville",
+        "name": "Leander of Seville"
+      },
+      {
+        "id": "leo-of-rome",
+        "name": "Leo of Rome"
+      },
+      {
+        "id": "lucifer-of-cagliari",
+        "name": "Lucifer of Cagliari"
+      },
+      {
+        "id": "macarius-the-great",
+        "name": "Macarius the Great"
+      },
+      {
+        "id": "macrina-the-younger",
+        "name": "Macrina the Younger"
+      },
+      {
+        "id": "magnus-felix-ennodius",
+        "name": "Magnus Felix Ennodius"
+      },
+      {
+        "id": "malchion",
+        "name": "Malchion"
+      },
+      {
+        "id": "marcellin-champagnat",
+        "name": "Marcellin Champagnat"
+      },
+      {
+        "id": "mark-the-hermit",
+        "name": "Mark the Hermit"
+      },
+      {
+        "id": "martin-of-braga",
+        "name": "Martin of Braga"
+      },
+      {
+        "id": "matthew-henry",
+        "name": "Matthew Henry"
+      },
+      {
+        "id": "matthew-poole",
+        "name": "Matthew Poole"
+      },
+      {
+        "id": "maximus-of-turin",
+        "name": "Maximus of Turin"
+      },
+      {
+        "id": "maximus-the-confessor",
+        "name": "Maximus the Confessor"
+      },
+      {
+        "id": "methodius-of-olympus",
+        "name": "Methodius of Olympus"
+      },
+      {
+        "id": "minucius-felix",
+        "name": "Minucius Felix"
+      },
+      {
+        "id": "nemesius-of-emesa",
+        "name": "Nemesius of Emesa"
+      },
+      {
+        "id": "nerses-of-lambron",
+        "name": "Nerses of Lambron"
+      },
+      {
+        "id": "nicetas-of-remesiana",
+        "name": "Nicetas of Remesiana"
+      },
+      {
+        "id": "nicholas-of-gorran",
+        "name": "Nicholas of Gorran"
+      },
+      {
+        "id": "nicholas-of-lyra",
+        "name": "Nicholas of Lyra"
+      },
+      {
+        "id": "nilus-of-sinai",
+        "name": "Nilus of Sinai"
+      },
+      {
+        "id": "oecumenius",
+        "name": "Oecumenius"
+      },
+      {
+        "id": "olympiodorus-of-alexandria",
+        "name": "Olympiodorus of Alexandria"
+      },
+      {
+        "id": "pachomius-the-great",
+        "name": "Pachomius the Great"
+      },
+      {
+        "id": "pacian-of-barcelona",
+        "name": "Pacian of Barcelona"
+      },
+      {
+        "id": "palladius-of-antioch",
+        "name": "Palladius of Antioch"
+      },
+      {
+        "id": "pamphilus-of-caesarea",
+        "name": "Pamphilus of Caesarea"
+      },
+      {
+        "id": "papias-of-hierapolis",
+        "name": "Papias of Hierapolis"
+      },
+      {
+        "id": "paschasius-of-dumium",
+        "name": "Paschasius of Dumium"
+      },
+      {
+        "id": "paterius",
+        "name": "Paterius"
+      },
+      {
+        "id": "patrick-and-lowth",
+        "name": "Patrick and Lowth"
+      },
+      {
+        "id": "patrick-of-ireland",
+        "name": "Patrick of Ireland"
+      },
+      {
+        "id": "paul-of-bush",
+        "name": "Paul of Bush"
+      },
+      {
+        "id": "paulinus-of-milan",
+        "name": "Paulinus of Milan"
+      },
+      {
+        "id": "paulinus-of-nola",
+        "name": "Paulinus of Nola"
+      },
+      {
+        "id": "paulus-orosius",
+        "name": "Paulus Orosius"
+      },
+      {
+        "id": "peter-chrysologus",
+        "name": "Peter Chrysologus"
+      },
+      {
+        "id": "peter-of-alexandria",
+        "name": "Peter of Alexandria"
+      },
+      {
+        "id": "peter-olivi",
+        "name": "Peter Olivi"
+      },
+      {
+        "id": "petrus-alphonsi",
+        "name": "Petrus Alphonsi"
+      },
+      {
+        "id": "philastrius-of-brescia",
+        "name": "Philastrius of Brescia"
+      },
+      {
+        "id": "phileas-of-thmuis",
+        "name": "Phileas of Thmuis"
+      },
+      {
+        "id": "philoxenus-of-mabbug",
+        "name": "Philoxenus of Mabbug"
+      },
+      {
+        "id": "polycarp-of-smyrna",
+        "name": "Polycarp of Smyrna"
+      },
+      {
+        "id": "polycrates-of-ephesus",
+        "name": "Polycrates Of Ephesus"
+      },
+      {
+        "id": "pontian-of-rome",
+        "name": "Pontian of Rome"
+      },
+      {
+        "id": "pope-anterus",
+        "name": "Pope Anterus"
+      },
+      {
+        "id": "pope-urban-i",
+        "name": "Pope Urban I"
+      },
+      {
+        "id": "pope-zephyrinus",
+        "name": "Pope Zephyrinus"
+      },
+      {
+        "id": "potamius-of-lisbon",
+        "name": "Potamius of Lisbon"
+      },
+      {
+        "id": "primasius-of-hadrumetum",
+        "name": "Primasius of Hadrumetum"
+      },
+      {
+        "id": "procopius-of-gaza",
+        "name": "Procopius of Gaza"
+      },
+      {
+        "id": "prosper-of-aquitaine",
+        "name": "Prosper of Aquitaine"
+      },
+      {
+        "id": "prudentius",
+        "name": "Prudentius"
+      },
+      {
+        "id": "pseudo-dionysius-the-areopagite",
+        "name": "Pseudo-Dionysius the Areopagite"
+      },
+      {
+        "id": "pseudo-tertullian",
+        "name": "Pseudo-Tertullian"
+      },
+      {
+        "id": "quodvultdeus",
+        "name": "Quodvultdeus"
+      },
+      {
+        "id": "rabanus-maurus",
+        "name": "Rabanus Maurus"
+      },
+      {
+        "id": "remigius-of-rheims",
+        "name": "Remigius of Rheims"
+      },
+      {
+        "id": "richard-challoner",
+        "name": "Richard Challoner"
+      },
+      {
+        "id": "richard-of-saint-victor",
+        "name": "Richard of Saint Victor"
+      },
+      {
+        "id": "rufinus-of-aquileia",
+        "name": "Rufinus of Aquileia"
+      },
+      {
+        "id": "salvian-the-presbyter",
+        "name": "Salvian the Presbyter"
+      },
+      {
+        "id": "severian-of-gabala",
+        "name": "Severian of Gabala"
+      },
+      {
+        "id": "severus-of-antioch",
+        "name": "Severus of Antioch"
+      },
+      {
+        "id": "shenoute-the-archimandrite",
+        "name": "Shenoute the Archimandrite"
+      },
+      {
+        "id": "shepherd-of-hermas",
+        "name": "Shepherd of Hermas"
+      },
+      {
+        "id": "sophronius-of-jerusalem",
+        "name": "Sophronius of Jerusalem"
+      },
+      {
+        "id": "sulpicius-severus",
+        "name": "Sulpicius Severus"
+      },
+      {
+        "id": "symeon-the-new-theologian",
+        "name": "Symeon the New Theologian"
+      },
+      {
+        "id": "tatian-the-assyrian",
+        "name": "Tatian the Assyrian"
+      },
+      {
+        "id": "tertullian-of-carthage",
+        "name": "Tertullian of Carthage"
+      },
+      {
+        "id": "the-apostolic-constitutions",
+        "name": "The Apostolic Constitutions"
+      },
+      {
+        "id": "the-didache",
+        "name": "The Didache"
+      },
+      {
+        "id": "theodore-of-tabennesi",
+        "name": "Theodore of Tabennesi"
+      },
+      {
+        "id": "theodore-the-stratelates",
+        "name": "Theodore the Stratelates"
+      },
+      {
+        "id": "theodotus-of-aetolia",
+        "name": "Theodotus of Aetolia"
+      },
+      {
+        "id": "theognostus-of-alexandria",
+        "name": "Theognostus Of Alexandria"
+      },
+      {
+        "id": "theonas-of-alexandria",
+        "name": "Theonas of Alexandria"
+      },
+      {
+        "id": "theophilus-of-alexandria",
+        "name": "Theophilus of Alexandria"
+      },
+      {
+        "id": "theophilus-of-antioch",
+        "name": "Theophilus of Antioch"
+      },
+      {
+        "id": "theophylact-of-ochrid",
+        "name": "Theophylact of Ochrid"
+      },
+      {
+        "id": "thietland-of-einsiedeln",
+        "name": "Thietland of Einsiedeln"
+      },
+      {
+        "id": "thomas-aquinas",
+        "name": "Thomas Aquinas"
+      },
+      {
+        "id": "titus-of-bostra",
+        "name": "Titus of Bostra"
+      },
+      {
+        "id": "venantius-of-camerino",
+        "name": "Venantius of Camerino"
+      },
+      {
+        "id": "verecundus-of-junca",
+        "name": "Verecundus of Junca"
+      },
+      {
+        "id": "victorinus-of-pettau",
+        "name": "Victorinus of Pettau"
+      },
+      {
+        "id": "vincent-of-lerins",
+        "name": "Vincent of Lérins"
+      },
+      {
+        "id": "walafrid-strabo",
+        "name": "Walafrid Strabo"
+      }
+    ]
+  },
   "prayers": {
     "count": 146,
     "categories": [
