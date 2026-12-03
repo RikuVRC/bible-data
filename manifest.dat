@@ -4,25 +4,101 @@
     "id": "wrld_0a91b1ac-631f-425d-b8af-91c8071138db",
     "name": "Bible Reader VR",
     "description": {
-      "en": "An interactive Bible reader designed for exploring Scripture together in VRChat․ Discover all 66 books across 8 translations‚ compare verses‚ explore 250‚000 cross-references and deepen your understanding with 320‚000 commentaries from more than 200 authors․ Highlight meaningful passages‚ save personal favorites and track your reading progress․",
-      "ja": "VRChatで仲間と一緒に聖書を学ぶためのインタラクティブな聖書リーダーです。8種類の翻訳で全66巻を読み、聖句を比較し、25万件の相互参照や200人以上の著者による32万件の注解を通じて理解を深めましょう。心に響く箇所をハイライトし、お気に入りに保存して、読書の進捗を記録できます。",
-      "es": "Un lector interactivo de la Biblia diseñado para explorar las Escrituras en comunidad en VRChat. Descubre los 66 libros en 8 traducciones, compara versículos, explora 250.000 referencias cruzadas y profundiza tu comprensión con 320.000 comentarios de más de 200 autores. Resalta pasajes significativos, guarda tus favoritos y registra tu progreso de lectura.",
-      "pt": "Um leitor interativo da Bíblia desenvolvido para explorar as Escrituras em conjunto no VRChat. Descubra os 66 livros em 8 traduções, compare versículos, explore 250.000 referências cruzadas e aprofunde sua compreensão com 320.000 comentários de mais de 200 autores. Destaque passagens significativas, salve seus favoritos e acompanhe seu progresso de leitura.",
-      "ko": "VRChat에서 함께 성경을 탐구할 수 있도록 설계된 인터랙티브 성경 리더입니다. 8가지 번역본으로 성경 66권을 읽고, 구절을 비교하며, 25만 건의 상호 참조와 200명 이상의 저자가 작성한 32만 건의 주석을 통해 이해를 깊게 할 수 있습니다. 의미 있는 구절을 강조 표시하고, 즐겨찾기에 저장하며, 읽기 진행 상황을 기록하세요.",
-      "zh": "一款专为在 VRChat 中共同探索圣经而设计的交互式圣经阅读器。通过8种译本阅读全部66卷经书，对比经文，探索25万条交叉引用，并借助200多位作者撰写的32万条注释加深理解。高亮标记有意义的经文，保存个人收藏，并记录阅读进度。",
-      "fr": "Un lecteur interactif de la Bible conçu pour explorer les Écritures ensemble dans VRChat. Découvrez les 66 livres dans 8 traductions, comparez les versets, explorez 250 000 références croisées et approfondissez votre compréhension grâce à 320 000 commentaires de plus de 200 auteurs. Surlignez les passages importants, enregistrez vos favoris et suivez votre progression de lecture.",
-      "de": "Ein interaktiver Bibelleser, mit dem du gemeinsam mit anderen die Heilige Schrift in VRChat erkunden kannst. Entdecke alle 66 Bücher in 8 Übersetzungen, vergleiche Bibelverse, erkunde 250.000 Querverweise und vertiefe dein Verständnis mit 320.000 Kommentaren von mehr als 200 Autoren. Markiere bedeutungsvolle Textstellen, speichere deine Favoriten und verfolge deinen Lesefortschritt.",
-      "ru": "Интерактивная Библия, созданная для совместного изучения Священного Писания в VRChat. Откройте для себя все 66 книг в 8 переводах, сравнивайте стихи, изучайте 250 000 перекрёстных ссылок и углубляйте своё понимание с помощью 320 000 комментариев более чем 200 авторов. Выделяйте значимые отрывки, сохраняйте избранное и отслеживайте прогресс чтения.",
-      "it": "Un lettore interattivo della Bibbia progettato per esplorare insieme le Scritture in VRChat. Scopri tutti i 66 libri in 8 traduzioni, confronta i versetti, esplora 250.000 riferimenti incrociati e approfondisci la tua comprensione con 320.000 commenti di oltre 200 autori. Evidenzia i passi significativi, salva i tuoi preferiti e monitora i tuoi progressi di lettura.",
-      "pl": "Interaktywny czytnik Biblii stworzony do wspólnego poznawania Pisma Świętego w VRChat. Odkrywaj wszystkie 66 ksiąg w 8 przekładach, porównuj wersety, korzystaj z 250 000 odsyłaczy biblijnych i pogłębiaj swoją wiedzę dzięki 320 000 komentarzy ponad 200 autorów. Zaznaczaj ważne fragmenty, zapisuj ulubione wersety i śledź swoje postępy w czytaniu.",
-      "nl": "Een interactieve Bijbellezer waarmee je samen de Heilige Schrift kunt ontdekken in VRChat. Ontdek alle 66 boeken in 8 vertalingen, vergelijk Bijbelverzen, verken 250.000 kruisverwijzingen en verdiep je begrip met 320.000 commentaren van meer dan 200 auteurs. Markeer betekenisvolle passages, bewaar je favorieten en houd je leesvoortgang bij.",
-      "id": "Pembaca Alkitab interaktif yang dirancang untuk mendalami Kitab Suci bersama di VRChat. Jelajahi seluruh 66 kitab dalam 8 terjemahan, bandingkan ayat, telusuri 250.000 referensi silang, dan perdalam pemahaman melalui 320.000 tafsiran dari lebih dari 200 penulis. Tandai bagian yang bermakna, simpan favorit pribadi, dan pantau kemajuan membaca Anda.",
-      "tr": "VRChat içinde Kutsal Kitap’ı birlikte keşfetmek için tasarlanmış etkileşimli bir Kutsal Kitap okuyucusu. 8 çeviride 66 kitabın tamamını keşfedin, ayetleri karşılaştırın, 250.000 çapraz referansı inceleyin ve 200’den fazla yazarın 320.000 yorumuyla anlayışınızı derinleştirin. Anlamlı bölümleri vurgulayın, favorilerinizi kaydedin ve okuma ilerlemenizi takip edin.",
-      "th": "โปรแกรมอ่านพระคัมภีร์แบบโต้ตอบที่ออกแบบมาเพื่อให้ทุกคนได้ศึกษาพระคัมภีร์ร่วมกันใน VRChat สำรวจพระคัมภีร์ทั้ง 66 เล่มใน 8 ฉบับแปล เปรียบเทียบข้อพระคัมภีร์ ศึกษาข้ออ้างอิงโยง 250,000 รายการ และเพิ่มความเข้าใจด้วยคำอธิบายพระคัมภีร์ 320,000 รายการจากผู้เขียนกว่า 200 คน ไฮไลต์ข้อความที่มีความหมาย บันทึกรายการโปรด และติดตามความคืบหน้าในการอ่านของคุณ",
-      "vi": "Một trình đọc Kinh Thánh tương tác được thiết kế để cùng nhau khám phá Thánh Kinh trong VRChat. Khám phá toàn bộ 66 sách với 8 bản dịch, so sánh các câu Kinh Thánh, tìm hiểu 250.000 tham chiếu chéo và nâng cao hiểu biết với 320.000 chú giải từ hơn 200 tác giả. Đánh dấu những đoạn có ý nghĩa, lưu các mục yêu thích và theo dõi tiến độ đọc của bạn.",
-      "uk": "Інтерактивна Біблія, створена для спільного вивчення Святого Письма у VRChat. Відкрийте для себе всі 66 книг у 8 перекладах, порівнюйте вірші, досліджуйте 250 000 перехресних посилань і поглиблюйте своє розуміння за допомогою 320 000 коментарів від понад 200 авторів. Виділяйте важливі уривки, зберігайте улюблені місця та відстежуйте свій прогрес читання.",
-      "ar": "قارئ تفاعلي للكتاب المقدس مصمم لاستكشاف الأسفار المقدسة معًا في VRChat. اكتشف جميع الأسفار الـ66 في 8 ترجمات، وقارن الآيات، واستكشف 250٬000 إحالة مرجعية متقاطعة، وعمّق فهمك من خلال 320٬000 تفسير لأكثر من 200 مؤلف. ميّز المقاطع ذات المعنى، واحفظ مفضلاتك الشخصية، وتابع تقدمك في القراءة.",
-      "hi": "VRChat में मिलकर पवित्र शास्त्र का अध्ययन करने के लिए बनाया गया एक इंटरैक्टिव बाइबल रीडर। 8 अनुवादों में सभी 66 पुस्तकों को पढ़ें, पदों की तुलना करें, 2,50,000 पारस्परिक संदर्भों का अध्ययन करें और 200 से अधिक लेखकों की 3,20,000 व्याख्याओं से अपनी समझ को गहरा करें। महत्वपूर्ण अंशों को हाइलाइट करें, अपने पसंदीदा अंश सहेजें और अपनी पढ़ने की प्रगति पर नज़र रखें।"
+      "en": [
+        "An interactive Bible reader designed for exploring Scripture together in VRChat․",
+        "Discover all 66 books across 8 translations‚ compare verses‚ explore 250‚000 cross-references and deepen your understanding with 320‚000 commentaries from more than 200 authors․",
+        "Highlight meaningful passages‚ save personal favorites and track your reading progress․"
+      ],
+      "ja": [
+        "VRChatで仲間と一緒に聖書を学ぶためのインタラクティブな聖書リーダーです。",
+        "8種類の翻訳で全66巻を読み、聖句を比較し、25万件の相互参照や200人以上の著者による32万件の注解を通じて理解を深めましょう。",
+        "心に響く箇所をハイライトし、お気に入りに保存して、読書の進捗を記録できます。"
+      ],
+      "es": [
+        "Un lector interactivo de la Biblia diseñado para explorar las Escrituras en comunidad en VRChat.",
+        "Descubre los 66 libros en 8 traducciones, compara versículos, explora 250.000 referencias cruzadas y profundiza tu comprensión con 320.000 comentarios de más de 200 autores.",
+        "Resalta pasajes significativos, guarda tus favoritos y registra tu progreso de lectura."
+      ],
+      "pt": [
+        "Um leitor interativo da Bíblia desenvolvido para explorar as Escrituras em conjunto no VRChat.",
+        "Descubra os 66 livros em 8 traduções, compare versículos, explore 250.000 referências cruzadas e aprofunde sua compreensão com 320.000 comentários de mais de 200 autores.",
+        "Destaque passagens significativas, salve seus favoritos e acompanhe seu progresso de leitura."
+      ],
+      "ko": [
+        "VRChat에서 함께 성경을 탐구할 수 있도록 설계된 인터랙티브 성경 리더입니다.",
+        "8가지 번역본으로 성경 66권을 읽고, 구절을 비교하며, 25만 건의 상호 참조와 200명 이상의 저자가 작성한 32만 건의 주석을 통해 이해를 깊게 할 수 있습니다.",
+        "의미 있는 구절을 강조 표시하고, 즐겨찾기에 저장하며, 읽기 진행 상황을 기록하세요."
+      ],
+      "zh": [
+        "一款专为在 VRChat 中共同探索圣经而设计的交互式圣经阅读器。",
+        "通过8种译本阅读全部66卷经书，对比经文，探索25万条交叉引用，并借助200多位作者撰写的32万条注释加深理解。",
+        "高亮标记有意义的经文，保存个人收藏，并记录阅读进度。"
+      ],
+      "fr": [
+        "Un lecteur interactif de la Bible conçu pour explorer les Écritures ensemble dans VRChat.",
+        "Découvrez les 66 livres dans 8 traductions, comparez les versets, explorez 250 000 références croisées et approfondissez votre compréhension grâce à 320 000 commentaires de plus de 200 auteurs.",
+        "Surlignez les passages importants, enregistrez vos favoris et suivez votre progression de lecture."
+      ],
+      "de": [
+        "Ein interaktiver Bibelleser, mit dem du gemeinsam mit anderen die Heilige Schrift in VRChat erkunden kannst.",
+        "Entdecke alle 66 Bücher in 8 Übersetzungen, vergleiche Bibelverse, erkunde 250.000 Querverweise und vertiefe dein Verständnis mit 320.000 Kommentaren von mehr als 200 Autoren.",
+        "Markiere bedeutungsvolle Textstellen, speichere deine Favoriten und verfolge deinen Lesefortschritt."
+      ],
+      "ru": [
+        "Интерактивная Библия, созданная для совместного изучения Священного Писания в VRChat.",
+        "Откройте для себя все 66 книг в 8 переводах, сравнивайте стихи, изучайте 250 000 перекрёстных ссылок и углубляйте своё понимание с помощью 320 000 комментариев более чем 200 авторов.",
+        "Выделяйте значимые отрывки, сохраняйте избранное и отслеживайте прогресс чтения."
+      ],
+      "it": [
+        "Un lettore interattivo della Bibbia progettato per esplorare insieme le Scritture in VRChat.",
+        "Scopri tutti i 66 libri in 8 traduzioni, confronta i versetti, esplora 250.000 riferimenti incrociati e approfondisci la tua comprensione con 320.000 commenti di oltre 200 autori.",
+        "Evidenzia i passi significativi, salva i tuoi preferiti e monitora i tuoi progressi di lettura."
+      ],
+      "pl": [
+        "Interaktywny czytnik Biblii stworzony do wspólnego poznawania Pisma Świętego w VRChat.",
+        "Odkrywaj wszystkie 66 ksiąg w 8 przekładach, porównuj wersety, korzystaj z 250 000 odsyłaczy biblijnych i pogłębiaj swoją wiedzę dzięki 320 000 komentarzy ponad 200 autorów.",
+        "Zaznaczaj ważne fragmenty, zapisuj ulubione wersety i śledź swoje postępy w czytaniu."
+      ],
+      "nl": [
+        "Een interactieve Bijbellezer waarmee je samen de Heilige Schrift kunt ontdekken in VRChat.",
+        "Ontdek alle 66 boeken in 8 vertalingen, vergelijk Bijbelverzen, verken 250.000 kruisverwijzingen en verdiep je begrip met 320.000 commentaren van meer dan 200 auteurs.",
+        "Markeer betekenisvolle passages, bewaar je favorieten en houd je leesvoortgang bij."
+      ],
+      "id": [
+        "Pembaca Alkitab interaktif yang dirancang untuk mendalami Kitab Suci bersama di VRChat.",
+        "Jelajahi seluruh 66 kitab dalam 8 terjemahan, bandingkan ayat, telusuri 250.000 referensi silang, dan perdalam pemahaman melalui 320.000 tafsiran dari lebih dari 200 penulis.",
+        "Tandai bagian yang bermakna, simpan favorit pribadi, dan pantau kemajuan membaca Anda."
+      ],
+      "tr": [
+        "VRChat içinde Kutsal Kitap’ı birlikte keşfetmek için tasarlanmış etkileşimli bir Kutsal Kitap okuyucusu.",
+        "8 çeviride 66 kitabın tamamını keşfedin, ayetleri karşılaştırın, 250.000 çapraz referansı inceleyin ve 200’den fazla yazarın 320.000 yorumuyla anlayışınızı derinleştirin.",
+        "Anlamlı bölümleri vurgulayın, favorilerinizi kaydedin ve okuma ilerlemenizi takip edin."
+      ],
+      "th": [
+        "โปรแกรมอ่านพระคัมภีร์แบบโต้ตอบที่ออกแบบมาเพื่อให้ทุกคนได้ศึกษาพระคัมภีร์ร่วมกันใน VRChat",
+        "สำรวจพระคัมภีร์ทั้ง 66 เล่มใน 8 ฉบับแปล เปรียบเทียบข้อพระคัมภีร์ ศึกษาข้ออ้างอิงโยง 250,000 รายการ และเพิ่มความเข้าใจด้วยคำอธิบายพระคัมภีร์ 320,000 รายการจากผู้เขียนกว่า 200 คน",
+        "ไฮไลต์ข้อความที่มีความหมาย บันทึกรายการโปรด และติดตามความคืบหน้าในการอ่านของคุณ"
+      ],
+      "vi": [
+        "Một trình đọc Kinh Thánh tương tác được thiết kế để cùng nhau khám phá Thánh Kinh trong VRChat.",
+        "Khám phá toàn bộ 66 sách với 8 bản dịch, so sánh các câu Kinh Thánh, tìm hiểu 250.000 tham chiếu chéo và nâng cao hiểu biết với 320.000 chú giải từ hơn 200 tác giả.",
+        "Đánh dấu những đoạn có ý nghĩa, lưu các mục yêu thích và theo dõi tiến độ đọc của bạn."
+      ],
+      "uk": [
+        "Інтерактивна Біблія, створена для спільного вивчення Святого Письма у VRChat.",
+        "Відкрийте для себе всі 66 книг у 8 перекладах, порівнюйте вірші, досліджуйте 250 000 перехресних посилань і поглиблюйте своє розуміння за допомогою 320 000 коментарів від понад 200 авторів.",
+        "Виділяйте важливі уривки, зберігайте улюблені місця та відстежуйте свій прогрес читання."
+      ],
+      "ar": [
+        "قارئ تفاعلي للكتاب المقدس مصمم لاستكشاف الأسفار المقدسة معًا في VRChat.",
+        "اكتشف جميع الأسفار الـ66 في 8 ترجمات، وقارن الآيات، واستكشف 250٬000 إحالة مرجعية متقاطعة، وعمّق فهمك من خلال 320٬000 تفسير لأكثر من 200 مؤلف.",
+        "ميّز المقاطع ذات المعنى، واحفظ مفضلاتك الشخصية، وتابع تقدمك في القراءة."
+      ],
+      "hi": [
+        "VRChat में मिलकर पवित्र शास्त्र का अध्ययन करने के लिए बनाया गया एक इंटरैक्टिव बाइबल रीडर।",
+        "8 अनुवादों में सभी 66 पुस्तकों को पढ़ें, पदों की तुलना करें, 2,50,000 पारस्परिक संदर्भों का अध्ययन करें और 200 से अधिक लेखकों की 3,20,000 व्याख्याओं से अपनी समझ को गहरा करें।",
+        "महत्वपूर्ण अंशों को हाइलाइट करें, अपने पसंदीदा अंश सहेजें और अपनी पढ़ने की प्रगति पर नज़र रखें।"
+      ]
     }
   },
   "translationCount": 8,
