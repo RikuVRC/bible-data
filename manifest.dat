@@ -135,7 +135,83 @@
     "id": "grp_7ef6cdb3-f704-4ce8-ac76-f38339af02af",
     "code": "BIBLE.6997",
     "name": "Bible Study VR",
-    "description": "A community for Bible study‚ Scripture discussion and learning together,"
+    "description": {
+      "en": [
+        "A community for Bible study‚ Scripture discussion and learning together․"
+      ],
+      "ja": [
+        "聖書を学び、聖句について語り合い、共に理解を深めるコミュニティ。"
+      ],
+      "es": [
+        "Una comunidad para estudiar la Biblia‚ compartir reflexiones y aprender juntos․"
+      ],
+      "pt": [
+        "Uma comunidade para estudar a Bíblia‚ discutir as Escrituras e aprender juntos․"
+      ],
+      "ko": [
+        "성경을 공부하고 말씀을 나누며 함께 배우는 공동체․"
+      ],
+      "zh": [
+        "一起学习圣经、交流经文心得的社群。"
+      ],
+      "fr": [
+        "Une communauté pour étudier la Bible‚ échanger et apprendre ensemble․"
+      ],
+      "de": [
+        "Eine Gemeinschaft zum Bibelstudium‚ Austausch und gemeinsamen Lernen․"
+      ],
+      "ru": [
+        "Сообщество для изучения Библии‚ обсуждения Писания и совместного обучения․"
+      ],
+      "it": [
+        "Una comunità per studiare la Bibbia‚ confrontarsi e imparare insieme․"
+      ],
+      "pl": [
+        "Społeczność do studiowania Biblii‚ rozmów o Piśmie i wspólnej nauki․"
+      ],
+      "nl": [
+        "Een gemeenschap voor Bijbelstudie‚ gesprekken over de Schrift en samen leren․"
+      ],
+      "id": [
+        "Komunitas untuk mendalami Alkitab‚ berdiskusi dan belajar bersama․"
+      ],
+      "tr": [
+        "Kutsal Kitap’ı incelemek‚ tartışmak ve birlikte öğrenmek için bir topluluk․"
+      ],
+      "th": [
+        "ชุมชนสำหรับศึกษาพระคัมภีร์ แลกเปลี่ยนความคิดเห็น และเรียนรู้ร่วมกัน"
+      ],
+      "vi": [
+        "Cộng đồng cùng học Kinh Thánh‚ thảo luận và chia sẻ hiểu biết․"
+      ],
+      "uk": [
+        "Спільнота для вивчення Біблії‚ обговорення Писання та спільного навчання․"
+      ],
+      "ar": [
+        "مجتمع لدراسة الكتاب المقدس ومناقشة نصوصه والتعلم معًا․"
+      ],
+      "hi": [
+        "बाइबल अध्ययन‚ पवित्रशास्त्र पर चर्चा और साथ सीखने का समुदाय।"
+      ],
+      "tl": [
+        "Komunidad para sa pag-aaral ng Bibliya‚ talakayan at sama-samang pagkatuto․"
+      ],
+      "ro": [
+        "O comunitate pentru studiul Bibliei‚ discuții și învățare împreună․"
+      ],
+      "sv": [
+        "En gemenskap för bibelstudier‚ samtal om Skriften och gemensamt lärande․"
+      ],
+      "fi": [
+        "Yhteisö Raamatun opiskeluun‚ keskusteluun ja yhdessä oppimiseen․"
+      ],
+      "cs": [
+        "Komunita pro studium Bible‚ diskusi o Písmu a společné učení․"
+      ],
+      "hu": [
+        "Közösség a Biblia tanulmányozására‚ megbeszélésére és közös tanulásra․"
+      ]
+    }
   },
   "translationCount": 8,
   "chapters": 9512,
